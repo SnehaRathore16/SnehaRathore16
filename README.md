@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sneha Rathore 👋
 
-<!--
-**SnehaRathore16/SnehaRathore16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at Manipal University Jaipur
 
-Here are some ideas to get you started:
+🎓 B.Sc. Computer Science (Hons.) - University of Delhi (CGPA: 9.095)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Currently working at Amazon as a GO-AI Associate
+
+💻 Skills:
+- Python
+- SQL
+- Java
+- Git & GitHub
+- Excel
+
+🌱 Currently Learning:
+- FastAPI
+- AWS Cloud
+- Data Structures & Algorithms
+
+🏆 Achievements:
+- Overall 2nd Rank in Graduation
+- BSES Sashakt Scholarship Recipient
+
+📫 Connect with me:
+
+- LinkedIn: linkedin.com/in/sneha-rathore
+- Email: rathoresneha1615@gmail.com
+
+⭐ Open to Software Development, Backend Development, and Technology Opportunities.
