@@ -24,7 +24,8 @@
 
 📫 Connect with me:
 
-- LinkedIn: linkedin.com/in/sneha-rathore
+- LinkedIn:[ www.linkedin.com/in/sneharathore16](https://www.linkedin.com/in/sneharathore16/)
+
 - Email: rathoresneha1615@gmail.com
 
 ⭐ Open to Software Development, Backend Development, and Technology Opportunities.
