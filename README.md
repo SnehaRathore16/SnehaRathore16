@@ -1,7 +1,5 @@
 # Hi, I'm Sneha Rathore 👋
 
-🎓 MCA Student at Manipal University Jaipur
-
 🎓 B.Sc. Computer Science (Hons.) - University of Delhi (CGPA: 9.095)
 
 💼 Currently working at Amazon as a GO-AI Associate
